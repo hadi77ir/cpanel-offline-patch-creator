@@ -1,0 +1,32 @@
+# Secrets and local inputs
+ssh-*
+*.pem
+*.key
+*.p12
+
+# Evidence and generated bundles
+evidence/
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+tmp/
