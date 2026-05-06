@@ -18,6 +18,7 @@ Use this guide to:
 
 - Do not start on a production host unless you have a maintenance window and a rollback plan.
 - Prefer a staging host, clone, snapshot-based VM, or disposable test server first.
+- Before any patch attempt, take a verified backup of all cPanel-hosted account data and all cPanel/WHM configuration files.
 - Always run inventory and `--dry-run` before a real apply.
 
 ## What the tester needs

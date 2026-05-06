@@ -18,6 +18,7 @@
 
 - بدون maintenance window و برنامهٔ rollback روی host production شروع نکنید.
 - در اولویت از staging، clone، snapshot-based VM یا سرور تستی disposable استفاده کنید.
+- پیش از هر تلاش برای patch، از تمام داده‌های میزبانی‌شده توسط cPanel و همهٔ فایل‌های پیکربندی cPanel/WHM یک backup معتبر و قابل‌بازگردانی تهیه کنید.
 - همیشه قبل از apply واقعی، inventory و `--dry-run` را اجرا کنید.
 
 ## پیش‌نیازهای تست‌کننده

@@ -317,6 +317,7 @@ See `docs/examples.md` for manual patcher execution examples.
 
 - Always run `--dry-run` first.
 - Test on a staging or clone environment before production rollout.
+- Take a verified backup of all cPanel-hosted account data and all cPanel/WHM configuration files before any patch attempt.
 - Review the generated `manifest.json` before use.
 - Keep credentials, evidence, and generated production bundles out of version control.
 
